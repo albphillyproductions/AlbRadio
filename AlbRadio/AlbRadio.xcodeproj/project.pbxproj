@@ -1,0 +1,707 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+0535465CDA807C0956C88DD2 /* Build configuration list for PBXNativeTarget "AlbRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F518AB2F712A7B9994D20EA2 /* Debug */,
+				D4077D8973C9754493C43E30 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+09F3380DDA31CCE930F10C1F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BCE4F4BD1A286112776B6125 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					F9FAEFEA3AD219A2374296EA = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "AlbRadio" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BCE4F4BD1A286112776B6125 /* AlbRadio */,
+				F9FAEFEA3AD219A2374296EA /* AlbRadioWidget */,
+			);
+		};
+0C8FBD8079D22C455E950D7B /* Assets.xcassets in Resources */ = {
+			isa = PBXBuildFile;
+			fileRef = 1BDA4AB52BA8904923363115 /* Assets.xcassets */;
+		};
+0F92FDC3E9CF8C347AB2096B /* WidgetViews.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = WidgetViews.swift;
+			path = AlbRadioWidget/WidgetViews.swift;
+			sourceTree = "<group>";
+		};
+114E31A1AC3944394437F508 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E15425B5AD952FF306D4113 /* AlbRadioApp.swift */,
+				185C357767CA2459614F4FBC /* ContentView.swift */,
+				3B165D6DDE8CE16AEA45B1B1 /* RadioPlayer.swift */,
+				87E619224746FB6D3CC0EB0D /* NowPlayingService.swift */,
+				7BCECD26A638EBEDB9956F9A /* SharedState.swift */,
+				891AB30CA82D46E54A1B6323 /* CarPlaySceneDelegate.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+1804058E93989FE92BC201A7 /* AlbRadioWidget.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = A8C0048FB36A69D6E8D488CD /* AlbRadioWidget.swift */;
+		};
+185C357767CA2459614F4FBC /* ContentView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = BEE469CDBF8DA6ADF21CE6E4 /* ContentView.swift */;
+		};
+1B59450EE3FF2637BB4E186F /* SwiftUI.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = SwiftUI.framework;
+			path = System/Library/Frameworks/SwiftUI.framework;
+			sourceTree = SDKROOT;
+		};
+1BDA4AB52BA8904923363115 /* Assets.xcassets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			name = Assets.xcassets;
+			path = AlbRadio/Assets.xcassets;
+			sourceTree = "<group>";
+		};
+1C4FDA26CE79076082F4BEED /* NowPlayingService.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = NowPlayingService.swift;
+			path = AlbRadio/NowPlayingService.swift;
+			sourceTree = "<group>";
+		};
+1D433158FA1EE1CFF7357CB9 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D9EF38A0BE9478CF005E4D0E /* AlbRadioWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "project" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A43692AD8BCEEB8B727C85B /* Debug */,
+				C28449456A5A705A7479770B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+206637E869EB97CCA2B7D930 /* WidgetProvider.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = WidgetProvider.swift;
+			path = AlbRadioWidget/WidgetProvider.swift;
+			sourceTree = "<group>";
+		};
+22DBB0A621525DA2E26962C7 /* TogglePlayIntent.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = TogglePlayIntent.swift;
+			path = AlbRadioWidget/TogglePlayIntent.swift;
+			sourceTree = "<group>";
+		};
+29DEE11E6EBB7B7D8B8E1B43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5D261B3D15D54CED9C64C2E /* WidgetKit.framework */,
+				446FA5CC5EC09DE28132B697 /* SwiftUI.framework */,
+				BBDB90BA082678F89688ACB7 /* AppIntents.framework */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+2E15425B5AD952FF306D4113 /* AlbRadioApp.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 3A58FF720F722BAE89D6F2D9 /* AlbRadioApp.swift */;
+		};
+2EA9BEFA01991F4F95141B45 /* AlbRadioWidget.appex */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.app-extension;
+			name = AlbRadioWidget.appex;
+			path = AlbRadioWidget.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CCBA6911CA098B98CC9B47E9 /* AlbRadio.app */,
+				2EA9BEFA01991F4F95141B45 /* AlbRadioWidget.appex */,
+			);
+			sourceTree = "<group>";
+		};
+32A1C8D00E4C197920BF7AF7 /* AlbRadioWidget */ = {
+			isa = PBXGroup;
+			children = (
+				A8C0048FB36A69D6E8D488CD /* AlbRadioWidget.swift */,
+				206637E869EB97CCA2B7D930 /* WidgetProvider.swift */,
+				0F92FDC3E9CF8C347AB2096B /* WidgetViews.swift */,
+				22DBB0A621525DA2E26962C7 /* TogglePlayIntent.swift */,
+				D75DD6F471CB58AF299166BB /* WidgetConfiguration.swift */,
+				65B6718AF2011C852884ADAF /* Info.plist */,
+				AB90597E6E73F8CBBDAB78C5 /* AlbRadioWidget.entitlements */,
+			);
+			sourceTree = "<group>";
+			path = AlbRadioWidget;
+		};
+38930C822865D0DF728AB839 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09F3380DDA31CCE930F10C1F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9FAEFEA3AD219A2374296EA;
+			remoteInfo = AlbRadioWidget;
+		};
+3997C78F7F6CDEE32058ED42 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = AlbRadioWidget/AlbRadioWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AlbRadioWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",,
+					"@executable_path/Frameworks",,
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albphilly.albradio.AlbRadioWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+3A58FF720F722BAE89D6F2D9 /* AlbRadioApp.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = AlbRadioApp.swift;
+			path = AlbRadio/AlbRadioApp.swift;
+			sourceTree = "<group>";
+		};
+3B165D6DDE8CE16AEA45B1B1 /* RadioPlayer.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = C75355595BD38B2861A249ED /* RadioPlayer.swift */;
+		};
+3B19562F8276B97F0CCE89CB /* TogglePlayIntent.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 22DBB0A621525DA2E26962C7 /* TogglePlayIntent.swift */;
+		};
+446FA5CC5EC09DE28132B697 /* SwiftUI.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 1B59450EE3FF2637BB4E186F /* SwiftUI.framework */;
+		};
+4A43692AD8BCEEB8B727C85B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",,
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS_EXPORT = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+518DA81DB9B99529C0C0AEBE /* AlbRadio */ = {
+			isa = PBXGroup;
+			children = (
+				5ADEA3A2FA453D1528581B9C /* AlbRadio */,
+				32A1C8D00E4C197920BF7AF7 /* AlbRadioWidget */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+				B687106895D06AA330DAFED5 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+540B3F63D0E5BEC9889E5FF1 /* WidgetProvider.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 206637E869EB97CCA2B7D930 /* WidgetProvider.swift */;
+		};
+5ADEA3A2FA453D1528581B9C /* AlbRadio */ = {
+			isa = PBXGroup;
+			children = (
+				3A58FF720F722BAE89D6F2D9 /* AlbRadioApp.swift */,
+				BEE469CDBF8DA6ADF21CE6E4 /* ContentView.swift */,
+				C75355595BD38B2861A249ED /* RadioPlayer.swift */,
+				1C4FDA26CE79076082F4BEED /* NowPlayingService.swift */,
+				A9AAB77E13BD1A316345C69F /* SharedState.swift */,
+				A6EA330A26F5C6A17808515B /* CarPlaySceneDelegate.swift */,
+				1BDA4AB52BA8904923363115 /* Assets.xcassets */,
+				899140537893D2DBAF1F8779 /* Info.plist */,
+				AAA4369719F82A94CA84C054 /* AlbRadio.entitlements */,
+			);
+			sourceTree = "<group>";
+			path = AlbRadio;
+		};
+5E8AE5E04E16EBB8B95D5415 /* AVFoundation.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = AVFoundation.framework;
+			path = System/Library/Frameworks/AVFoundation.framework;
+			sourceTree = SDKROOT;
+		};
+65B6718AF2011C852884ADAF /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = Info.plist;
+			path = AlbRadioWidget/Info.plist;
+			sourceTree = "<group>";
+		};
+77085718FD66989319481636 /* WidgetViews.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 0F92FDC3E9CF8C347AB2096B /* WidgetViews.swift */;
+		};
+7BCECD26A638EBEDB9956F9A /* SharedState.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = A9AAB77E13BD1A316345C69F /* SharedState.swift */;
+		};
+83804166EB9A12771ECB0C98 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C8FBD8079D22C455E950D7B /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+87E619224746FB6D3CC0EB0D /* NowPlayingService.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 1C4FDA26CE79076082F4BEED /* NowPlayingService.swift */;
+		};
+891AB30CA82D46E54A1B6323 /* CarPlaySceneDelegate.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = A6EA330A26F5C6A17808515B /* CarPlaySceneDelegate.swift */;
+		};
+899140537893D2DBAF1F8779 /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = Info.plist;
+			path = AlbRadio/Info.plist;
+			sourceTree = "<group>";
+		};
+8E111A98354C2E9F174E4961 /* WidgetKit.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = WidgetKit.framework;
+			path = System/Library/Frameworks/WidgetKit.framework;
+			sourceTree = SDKROOT;
+		};
+931292C89E4EBC9CD2669ECA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9FAEFEA3AD219A2374296EA /* AlbRadioWidget */;
+			targetProxy = 38930C822865D0DF728AB839 /* PBXContainerItemProxy */;
+		};
+948C44E430B11FB7FA9F2084 /* MediaPlayer.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = MediaPlayer.framework;
+			path = System/Library/Frameworks/MediaPlayer.framework;
+			sourceTree = SDKROOT;
+		};
+9778AB012ABD410C4E0E9A98 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A98F77733829041049CA74B /* CarPlay.framework */,
+				B97816D434B05794F41C799A /* MediaPlayer.framework */,
+				9B5D79DD29688C5E9AC3311E /* AVFoundation.framework */,
+				E5D261B3D15D54CED9C64C2E /* WidgetKit.framework */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+9A98F77733829041049CA74B /* CarPlay.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = A04ECA1F63AA76159C288790 /* CarPlay.framework */;
+		};
+9B5D79DD29688C5E9AC3311E /* AVFoundation.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 5E8AE5E04E16EBB8B95D5415 /* AVFoundation.framework */;
+		};
+A04ECA1F63AA76159C288790 /* CarPlay.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = CarPlay.framework;
+			path = System/Library/Frameworks/CarPlay.framework;
+			sourceTree = SDKROOT;
+		};
+A6EA330A26F5C6A17808515B /* CarPlaySceneDelegate.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = CarPlaySceneDelegate.swift;
+			path = AlbRadio/CarPlaySceneDelegate.swift;
+			sourceTree = "<group>";
+		};
+A8C0048FB36A69D6E8D488CD /* AlbRadioWidget.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = AlbRadioWidget.swift;
+			path = AlbRadioWidget/AlbRadioWidget.swift;
+			sourceTree = "<group>";
+		};
+A9AAB77E13BD1A316345C69F /* SharedState.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = SharedState.swift;
+			path = AlbRadio/SharedState.swift;
+			sourceTree = "<group>";
+		};
+AAA4369719F82A94CA84C054 /* AlbRadio.entitlements */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			name = AlbRadio.entitlements;
+			path = AlbRadio/AlbRadio.entitlements;
+			sourceTree = "<group>";
+		};
+AB90597E6E73F8CBBDAB78C5 /* AlbRadioWidget.entitlements */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			name = AlbRadioWidget.entitlements;
+			path = AlbRadioWidget/AlbRadioWidget.entitlements;
+			sourceTree = "<group>";
+		};
+B687106895D06AA330DAFED5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A04ECA1F63AA76159C288790 /* CarPlay.framework */,
+				948C44E430B11FB7FA9F2084 /* MediaPlayer.framework */,
+				5E8AE5E04E16EBB8B95D5415 /* AVFoundation.framework */,
+				8E111A98354C2E9F174E4961 /* WidgetKit.framework */,
+				1B59450EE3FF2637BB4E186F /* SwiftUI.framework */,
+				EE3252D3D5C10FE6402BA0D2 /* AppIntents.framework */,
+			);
+			sourceTree = "<group>";
+		};
+B97816D434B05794F41C799A /* MediaPlayer.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 948C44E430B11FB7FA9F2084 /* MediaPlayer.framework */;
+		};
+B97C41A76F728BADB91995E5 /* WidgetConfiguration.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = D75DD6F471CB58AF299166BB /* WidgetConfiguration.swift */;
+		};
+BBDB90BA082678F89688ACB7 /* AppIntents.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = EE3252D3D5C10FE6402BA0D2 /* AppIntents.framework */;
+		};
+BCE4F4BD1A286112776B6125 /* AlbRadio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0535465CDA807C0956C88DD2 /* Build configuration list for PBXNativeTarget "AlbRadio" */;
+			buildPhases = (
+				114E31A1AC3944394437F508 /* Sources */,
+				9778AB012ABD410C4E0E9A98 /* Frameworks */,
+				83804166EB9A12771ECB0C98 /* Resources */,
+				1D433158FA1EE1CFF7357CB9 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				931292C89E4EBC9CD2669ECA /* PBXTargetDependency */,
+			);
+			name = AlbRadio;
+			productName = AlbRadio;
+			productReference = CCBA6911CA098B98CC9B47E9 /* AlbRadio */;
+			productType = "com.apple.product-type.application";
+		};
+BEE469CDBF8DA6ADF21CE6E4 /* ContentView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = ContentView.swift;
+			path = AlbRadio/ContentView.swift;
+			sourceTree = "<group>";
+		};
+C28449456A5A705A7479770B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS_EXPORT = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+C75355595BD38B2861A249ED /* RadioPlayer.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = RadioPlayer.swift;
+			path = AlbRadio/RadioPlayer.swift;
+			sourceTree = "<group>";
+		};
+CCBA6911CA098B98CC9B47E9 /* AlbRadio.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			name = AlbRadio.app;
+			path = AlbRadio.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+CCC0FB2773D7FB4368CEB11E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1804058E93989FE92BC201A7 /* AlbRadioWidget.swift */,
+				540B3F63D0E5BEC9889E5FF1 /* WidgetProvider.swift */,
+				77085718FD66989319481636 /* WidgetViews.swift */,
+				3B19562F8276B97F0CCE89CB /* TogglePlayIntent.swift */,
+				B97C41A76F728BADB91995E5 /* WidgetConfiguration.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+D4077D8973C9754493C43E30 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AlbRadio/AlbRadio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AlbRadio/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",,
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albphilly.albradio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+D75DD6F471CB58AF299166BB /* WidgetConfiguration.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = WidgetConfiguration.swift;
+			path = AlbRadioWidget/WidgetConfiguration.swift;
+			sourceTree = "<group>";
+		};
+D9EF38A0BE9478CF005E4D0E /* AlbRadioWidget.appex in Embed App Extensions */ = {
+			isa = PBXBuildFile;
+			fileRef = 2EA9BEFA01991F4F95141B45 /* AlbRadioWidget.appex */;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+E5A4BD1AF610C281057F7223 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = AlbRadioWidget/AlbRadioWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AlbRadioWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",,
+					"@executable_path/Frameworks",,
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albphilly.albradio.AlbRadioWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+E5D261B3D15D54CED9C64C2E /* WidgetKit.framework in Frameworks */ = {
+			isa = PBXBuildFile;
+			fileRef = 8E111A98354C2E9F174E4961 /* WidgetKit.framework */;
+		};
+EA1BCA920C75890CBA4ED884 /* Build configuration list for PBXNativeTarget "AlbRadioWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3997C78F7F6CDEE32058ED42 /* Debug */,
+				E5A4BD1AF610C281057F7223 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+EBB11F21C70EBE9557321560 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C8FBD8079D22C455E950D7B /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+EE3252D3D5C10FE6402BA0D2 /* AppIntents.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = AppIntents.framework;
+			path = System/Library/Frameworks/AppIntents.framework;
+			sourceTree = SDKROOT;
+		};
+F518AB2F712A7B9994D20EA2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AlbRadio/AlbRadio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AlbRadio/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",,
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albphilly.albradio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+F9FAEFEA3AD219A2374296EA /* AlbRadioWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA1BCA920C75890CBA4ED884 /* Build configuration list for PBXNativeTarget "AlbRadioWidget" */;
+			buildPhases = (
+				CCC0FB2773D7FB4368CEB11E /* Sources */,
+				29DEE11E6EBB7B7D8B8E1B43 /* Frameworks */,
+				EBB11F21C70EBE9557321560 /* Resources */,
+			);
+			buildRules = (
+			);
+			name = AlbRadioWidget;
+			productName = AlbRadioWidget;
+			productReference = 2EA9BEFA01991F4F95141B45 /* AlbRadioWidget */;
+			productType = "com.apple.product-type.app-extension";
+		};
+	};
+	rootObject = 09F3380DDA31CCE930F10C1F /* Project object */;
+}
