@@ -89,7 +89,7 @@
 			isa = PBXFileReference;
 			lastKnownFileType = folder.assetcatalog;
 			name = Assets.xcassets;
-			path = AlbRadio/Assets.xcassets;
+			path = Assets.xcassets;
 			sourceTree = "<group>";
 		};
 1C4FDA26CE79076082F4BEED /* NowPlayingService.swift */ = {
