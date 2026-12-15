@@ -417,7 +417,7 @@ A8C0048FB36A69D6E8D488CD /* AlbRadioWidget.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = AlbRadioWidget.swift;
-			path = AlbRadioWidget/AlbRadioWidget.swift;
+			path = AlbRadioWidget.swift;
 			sourceTree = "<group>";
 		};
 A9AAB77E13BD1A316345C69F /* SharedState.swift */ = {
