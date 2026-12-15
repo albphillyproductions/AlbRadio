@@ -96,7 +96,7 @@
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = NowPlayingService.swift;
-			path = AlbRadio/NowPlayingService.swift;
+			path = NowPlayingService.swift;
 			sourceTree = "<group>";
 		};
 1D433158FA1EE1CFF7357CB9 /* Embed App Extensions */ = {
