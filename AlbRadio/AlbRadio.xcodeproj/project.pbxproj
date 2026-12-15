@@ -488,7 +488,7 @@ BEE469CDBF8DA6ADF21CE6E4 /* ContentView.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = ContentView.swift;
-			path = AlbRadio/ContentView.swift;
+			path = ContentView.swift;
 			sourceTree = "<group>";
 		};
 C28449456A5A705A7479770B /* Release */ = {
