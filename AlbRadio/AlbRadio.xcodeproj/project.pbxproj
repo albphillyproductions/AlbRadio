@@ -601,7 +601,7 @@ D75DD6F471CB58AF299166BB /* WidgetConfiguration.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = WidgetConfiguration.swift;
-			path = AlbRadioWidget/WidgetConfiguration.swift;
+			path = WidgetConfiguration.swift;
 			sourceTree = "<group>";
 		};
 D9EF38A0BE9478CF005E4D0E /* AlbRadioWidget.appex in Embed App Extensions */ = {
