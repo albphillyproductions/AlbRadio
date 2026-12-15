@@ -123,14 +123,14 @@
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = WidgetProvider.swift;
-			path = AlbRadioWidget/WidgetProvider.swift;
+			path = WidgetProvider.swift;
 			sourceTree = "<group>";
 		};
 22DBB0A621525DA2E26962C7 /* TogglePlayIntent.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = TogglePlayIntent.swift;
-			path = AlbRadioWidget/TogglePlayIntent.swift;
+			path = TogglePlayIntent.swift;
 			sourceTree = "<group>";
 		};
 29DEE11E6EBB7B7D8B8E1B43 /* Frameworks */ = {
