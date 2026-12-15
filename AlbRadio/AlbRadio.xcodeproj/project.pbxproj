@@ -552,7 +552,7 @@ C75355595BD38B2861A249ED /* RadioPlayer.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = RadioPlayer.swift;
-			path = AlbRadio/RadioPlayer.swift;
+			path = RadioPlayer.swift;
 			sourceTree = "<group>";
 		};
 CCBA6911CA098B98CC9B47E9 /* AlbRadio.app */ = {
