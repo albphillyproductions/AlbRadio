@@ -624,7 +624,7 @@ E5A4BD1AF610C281057F7223 /* Release */ = {
 				INFOPLIST_FILE = AlbRadioWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",,
+					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
@@ -676,7 +676,7 @@ F518AB2F712A7B9994D20EA2 /* Debug */ = {
 				INFOPLIST_FILE = AlbRadio/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",,
+					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
