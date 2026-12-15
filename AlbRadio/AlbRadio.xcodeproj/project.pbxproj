@@ -424,7 +424,7 @@ A9AAB77E13BD1A316345C69F /* SharedState.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = SharedState.swift;
-			path = AlbRadio/SharedState.swift;
+			path = SharedState.swift;
 			sourceTree = "<group>";
 		};
 AAA4369719F82A94CA84C054 /* AlbRadio.entitlements */ = {
