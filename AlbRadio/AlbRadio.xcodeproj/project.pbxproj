@@ -210,7 +210,7 @@
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = AlbRadioApp.swift;
-			path = AlbRadio/AlbRadioApp.swift;
+			path = AlbRadioApp.swift;
 			sourceTree = "<group>";
 		};
 3B165D6DDE8CE16AEA45B1B1 /* RadioPlayer.swift in Sources */ = {
