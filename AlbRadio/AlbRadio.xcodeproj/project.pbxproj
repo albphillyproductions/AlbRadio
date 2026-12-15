@@ -54,7 +54,7 @@
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
 			name = WidgetViews.swift;
-			path = AlbRadioWidget/WidgetViews.swift;
+			path = WidgetViews.swift;
 			sourceTree = "<group>";
 		};
 114E31A1AC3944394437F508 /* Sources */ = {
